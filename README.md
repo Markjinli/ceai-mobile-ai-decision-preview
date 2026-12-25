@@ -1,3 +1,5 @@
+> 🌐 **GitHub Pages：** <https://markjinli.github.io/ceai-mobile-ai-decision-preview/>
+
 # CEAI 移动端 AI 决策原型
 
 Mobile AI decision flow prototype for CEAI Library — 移动端优先的 AI 选机助手原型。
